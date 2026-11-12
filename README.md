@@ -3,7 +3,7 @@
 [![Discord](https://img.shields.io/discord/1308812521456799765?logo=discord&style=flat-square)](https://discord.gg/qhaMc2qCYB)
 [![Matrix](https://img.shields.io/badge/Matrix-000?logo=matrix&logoColor=fff)](https://matrix.to/#/#nobodywho:matrix.org)
 [![Mastodon](https://img.shields.io/badge/Mastodon-6364FF?logo=mastodon&logoColor=fff&style=flat-square)](https://mastodon.gamedev.place/@nobodywho)
-[![Docs](https://img.shields.io/badge/Docs-lightblue?style=flat-square)](https://docs.nobodywho.ooo)
+[![Docs](https://img.shields.io/badge/Docs-lightblue?style=flat-square)](https://docs.nobodywho.ai)
 
 # NobodyWho Kotlin Starter App
 
@@ -148,7 +148,7 @@ scripts/                      # Model download and push scripts
 
 ## Learn More
 
-- [NobodyWho documentation](https://docs.nobodywho.ooo)
+- [NobodyWho documentation](https://docs.nobodywho.ai)
 - [NobodyWho on GitHub](https://github.com/nobodywho-ooo/nobodywho)
 
 ## License
