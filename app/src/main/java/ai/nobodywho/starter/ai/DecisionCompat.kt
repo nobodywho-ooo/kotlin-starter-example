@@ -13,7 +13,7 @@ import java.io.Closeable
 /**
  * Drop-in replacement for [ai.nobodywho.Decision] on Android.
  *
- * Workaround for nobodywho-android 6.0.0: `Decision.decide()` crashes on Android with
+ * Workaround for nobodywho-android 6.0.0 and 7.0.0: `Decision.decide()` crashes on Android with
  * `NoSuchMethodError: JSONStringer.array()`, because the Kotlin wrapper is compiled against
  * the desktop `org.json` library while Android ships its own, incompatible, `org.json`.
  * This class calls the same native API and (de)serializes JSON with Android's `org.json`.

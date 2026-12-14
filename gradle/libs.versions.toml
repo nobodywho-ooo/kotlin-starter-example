@@ -11,7 +11,7 @@ composeBom = "2026.02.01"
 materialIconsExtended = "1.7.8"
 navigationCompose = "2.9.8"
 markdownRenderer = "0.46.0"
-nobodywho = "6.0.0"
+nobodywho = "7.0.0"
 
 [libraries]
 androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
