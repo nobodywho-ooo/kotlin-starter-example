@@ -15,6 +15,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import java.util.Locale
 
 val HighlightGreen = Color(0xFF34C759)
@@ -50,19 +51,20 @@ fun Pill(label: String, probability: Double? = null, highlighted: Boolean = fals
         contentColor = if (highlighted) Color.White else MaterialTheme.colorScheme.onSurface,
     ) {
         Column(
-            modifier = Modifier.padding(horizontal = 18.dp, vertical = 8.dp),
+            modifier = Modifier.padding(horizontal = 18.dp, vertical = 6.dp),
             horizontalAlignment = Alignment.CenterHorizontally,
-            verticalArrangement = Arrangement.spacedBy(2.dp),
         ) {
             Text(
                 text = label.replaceFirstChar { it.uppercase() },
                 style = MaterialTheme.typography.bodyMedium,
+                lineHeight = 18.sp,
                 fontWeight = FontWeight.Bold,
             )
             if (probability != null) {
                 Text(
                     text = String.format(Locale.getDefault(), "%.1f%%", probability * 100),
                     style = MaterialTheme.typography.labelSmall,
+                    lineHeight = 12.sp,
                 )
             }
         }
